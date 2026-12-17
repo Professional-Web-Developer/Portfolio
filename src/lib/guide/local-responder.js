@@ -15,6 +15,7 @@ import {
     programmingLanguages,
     education,
     certification,
+    awards,
     contact,
     destinations,
     tourStops,
@@ -205,7 +206,7 @@ const answers = {
     certification: () =>
         `Kavin holds the ${certification.title} certification, issued by ${certification.issuer} on ${certification.issued}. ${certification.plain}\n` +
         `You can verify it on Credly: ${certification.link}\n` +
-        'Kavin also ranked 1st in the undergraduate Computer Science department. Both are in the Education & Certification section.',
+        `Kavin also received the ${awards[0].title} from ${awards[0].issuer}, and ranked 1st in the undergraduate Computer Science department. All of these are in the Education, Certification & Awards section.`,
 
     contact: () =>
         'You can reach Kavin here:\n' +
@@ -388,7 +389,7 @@ export function respondLocally(turns) {
             : { text };
     }
 
-    // Certification and achievements (shown in the Education & Certification section).
+    // Certification, awards and achievements (shown in the Education, Certification & Awards section).
     if (has(q, 'certification', 'certifications', 'certified', 'certificate', 'certificates', 'credly', 'badge', 'achievement', 'achievements', 'award', 'awards', 'rank', 'ranked', 'topper', 'architect')) {
         const text = answers.certification();
         return wantsNav ? { navigate: 'education', text: `${here('education')} ${text}` } : { text };

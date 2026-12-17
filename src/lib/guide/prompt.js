@@ -7,6 +7,7 @@ import {
     programmingLanguages,
     education,
     certification,
+    awards,
     contact,
     destinations,
     tourStops,
@@ -73,6 +74,9 @@ ${edu}
 ## Certification
 ${certification.title}, issued by ${certification.issuer} on ${certification.issued}. Verify: ${certification.link}
 In plain words: ${certification.plain}
+
+## Awards
+${awards.map((a) => `${a.title}, from ${a.issuer}. In plain words: ${a.plain}`).join('\n')}
 
 ## Contact
 Email: ${contact.email}

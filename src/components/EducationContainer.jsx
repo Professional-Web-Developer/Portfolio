@@ -1,10 +1,17 @@
 'use client';
 import React from 'react';
 import { motion } from 'framer-motion';
-import { GraduationCap, BadgeCheck, Calendar, Award, ArrowUpRight } from 'lucide-react';
+import { GraduationCap, BadgeCheck, Calendar, Award, ArrowUpRight, Trophy } from 'lucide-react';
 import './EducationContainer.css';
 
 const items = [
+  {
+    kind: 'Award',
+    title: 'Adapt and Impact Award',
+    org: 'Belsterns Technologies',
+    icon: <Trophy />,
+    featured: true,
+  },
   {
     kind: 'Certification',
     title: 'Claude Certified Architect – Foundations',
@@ -46,7 +53,7 @@ function EducationContainer() {
           viewport={{ once: true }}
           className="section-header"
         >
-          <h2>Education &amp; Certification</h2>
+          <h2>Education, Certification &amp; Awards</h2>
         </motion.div>
 
         <div className="timeline">

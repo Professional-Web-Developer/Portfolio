@@ -217,9 +217,15 @@ export const STOPS = [
     place: 'Campus',
     sectionHref: '/#education',
     sectionLabel: 'See the Education section',
-    kicker: 'Education & Certification',
-    title: 'Degrees and a Claude credential',
+    kicker: 'Education, Certification & Awards',
+    title: 'Degrees, a Claude credential and an award',
     blocks: [
+      {
+        type: 'credential',
+        kind: 'Award',
+        title: 'Adapt and Impact Award',
+        org: 'Belsterns Technologies',
+      },
       {
         type: 'credential',
         kind: 'Certification',

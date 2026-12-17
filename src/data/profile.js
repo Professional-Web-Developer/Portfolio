@@ -220,6 +220,14 @@ export const certification = {
     plain: 'A certification from Anthropic (the company that makes the Claude AI models) showing that Kavin knows how to design systems built on Claude.',
 };
 
+export const awards = [
+    {
+        title: 'Adapt and Impact Award',
+        issuer: 'Belsterns Technologies',
+        plain: 'An award Kavin received from Belsterns Technologies, the company Kavin works at.',
+    },
+];
+
 export const contact = {
     email: 'pasupathy.kavinmca@gmail.com',
     phone: '+91 8667328882',
@@ -260,7 +268,7 @@ export const destinations = {
     education: {
         kind: 'section',
         label: 'Education',
-        summary: 'The "Education & Certification" section: the Claude Certified Architect certification, an MCA and a B.Sc. in Computer Science.',
+        summary: 'The "Education, Certification & Awards" section: the Adapt and Impact Award from Belsterns Technologies, the Claude Certified Architect certification, an MCA and a B.Sc. in Computer Science.',
     },
     contact: {
         kind: 'section',
