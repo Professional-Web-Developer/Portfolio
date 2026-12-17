@@ -24,7 +24,7 @@ The page renders in this order (`src/app/page.js`); the header links are plain `
 | Experience | `experience` | `ExperienceContainer.jsx` |
 | Projects | `projects` | `ProjectContainer.jsx` |
 | Skills | `skills` | `Skillcontainer.jsx` |
-| Education & Certification | `education` | `EducationContainer.jsx` |
+| Education, Certification & Awards | `education` | `EducationContainer.jsx` |
 | Contact | `contact` | `Contact.jsx` |
 
 Projects lists two featured projects, ChatCart AI and BlackSpace AI, followed by three earlier MERN projects in compact cards. The ChatCart AI card shows a diagram of its request flow rather than a screenshot.

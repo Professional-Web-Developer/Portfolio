@@ -1,10 +1,18 @@
 'use client';
 import React from 'react';
 import { motion } from 'framer-motion';
-import { GraduationCap, BadgeCheck, Calendar, Award, ArrowUpRight } from 'lucide-react';
+import { GraduationCap, BadgeCheck, Calendar, Award, ArrowUpRight, Trophy } from 'lucide-react';
 import './EducationContainer.css';
 
 const items = [
+  {
+    kind: 'Award',
+    title: 'Adapt and Impact Award',
+    org: 'Belsterns Technologies',
+    duration: 'Annual Meetup 2026',
+    icon: <Trophy />,
+    featured: true,
+  },
   {
     kind: 'Certification',
     title: 'Claude Certified Architect – Foundations',
@@ -46,7 +54,7 @@ function EducationContainer() {
           viewport={{ once: true }}
           className="section-header"
         >
-          <h2>Education &amp; Certification</h2>
+          <h2>Education, Certification &amp; Awards</h2>
         </motion.div>
 
         <div className="timeline">
@@ -70,12 +78,16 @@ function EducationContainer() {
                 </div>
                 {(item.duration || item.score) && (
                   <div className="timeline-details">
-                    <div className="detail-row">
-                      <Calendar size={16} /> <span>{item.duration}</span>
-                    </div>
-                    <div className="detail-row">
-                      <Award size={16} /> <span>{item.score}</span>
-                    </div>
+                    {item.duration && (
+                      <div className="detail-row">
+                        <Calendar size={16} /> <span>{item.duration}</span>
+                      </div>
+                    )}
+                    {item.score && (
+                      <div className="detail-row">
+                        <Award size={16} /> <span>{item.score}</span>
+                      </div>
+                    )}
                   </div>
                 )}
                 {item.link && (

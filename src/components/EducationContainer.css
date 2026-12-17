@@ -13,7 +13,7 @@
 .timeline {
     position: relative;
     display: grid;
-    grid-template-columns: repeat(3, 1fr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 16px;
 }
 
@@ -36,7 +36,7 @@
     flex-direction: column;
 }
 
-/* The certification card is the featured one */
+/* The award and certification cards are the featured ones */
 .timeline-content--featured {
     background:
         linear-gradient(180deg, var(--primary-soft), transparent 60%),
