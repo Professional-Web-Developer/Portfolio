@@ -76,7 +76,7 @@ ${certification.title}, issued by ${certification.issuer} on ${certification.iss
 In plain words: ${certification.plain}
 
 ## Awards
-${awards.map((a) => `${a.title}, from ${a.issuer}. In plain words: ${a.plain}`).join('\n')}
+${awards.map((a) => `${a.title}, from ${a.issuer}, received at the ${a.event}. In plain words: ${a.plain}`).join('\n')}
 
 ## Contact
 Email: ${contact.email}

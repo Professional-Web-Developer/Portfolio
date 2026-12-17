@@ -100,7 +100,7 @@ await test('local: facts', () => {
     assert.match(ask('Where did Kavin study?').text, /CGPA 7\.57\b/);
     assert.doesNotMatch(ask('Where did Kavin study?').text, /HSC|SSLC/);
     assert.match(ask('Is Kavin certified?').text, /Claude Certified Architect - Foundations.*Anthropic.*Sep 17, 2026/s);
-    assert.match(ask('Has Kavin won any awards?').text, /Adapt and Impact Award.*Belsterns Technologies/s);
+    assert.match(ask('Has Kavin won any awards?').text, /Adapt and Impact Award.*Belsterns Technologies.*Annual Meetup 2026/s);
     assert.match(ask('Tell me about BlackSpace AI').text, /github\.com\/Professional-Web-Developer\/BlackSpaceAI/);
     assert.match(ask('what is the home rental project').text, /House_Rental/);
     assert.match(ask('real estate platform?').text, /Real-Estate/);

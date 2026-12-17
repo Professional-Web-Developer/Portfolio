@@ -225,6 +225,7 @@ export const STOPS = [
         kind: 'Award',
         title: 'Adapt and Impact Award',
         org: 'Belsterns Technologies',
+        meta: ['Annual Meetup 2026'],
       },
       {
         type: 'credential',

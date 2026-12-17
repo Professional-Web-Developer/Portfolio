@@ -224,7 +224,8 @@ export const awards = [
     {
         title: 'Adapt and Impact Award',
         issuer: 'Belsterns Technologies',
-        plain: 'An award Kavin received from Belsterns Technologies, the company Kavin works at.',
+        event: 'Annual Meetup 2026',
+        plain: 'An award Kavin received from Belsterns Technologies, the company Kavin works at, at its Annual Meetup in 2026.',
     },
 ];
 
@@ -268,7 +269,7 @@ export const destinations = {
     education: {
         kind: 'section',
         label: 'Education',
-        summary: 'The "Education, Certification & Awards" section: the Adapt and Impact Award from Belsterns Technologies, the Claude Certified Architect certification, an MCA and a B.Sc. in Computer Science.',
+        summary: 'The "Education, Certification & Awards" section: the Adapt and Impact Award from Belsterns Technologies (Annual Meetup 2026), the Claude Certified Architect certification, an MCA and a B.Sc. in Computer Science.',
     },
     contact: {
         kind: 'section',

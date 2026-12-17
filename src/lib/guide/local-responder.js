@@ -206,7 +206,7 @@ const answers = {
     certification: () =>
         `Kavin holds the ${certification.title} certification, issued by ${certification.issuer} on ${certification.issued}. ${certification.plain}\n` +
         `You can verify it on Credly: ${certification.link}\n` +
-        `Kavin also received the ${awards[0].title} from ${awards[0].issuer}, and ranked 1st in the undergraduate Computer Science department. All of these are in the Education, Certification & Awards section.`,
+        `Kavin also received the ${awards[0].title} from ${awards[0].issuer} at the ${awards[0].event}, and ranked 1st in the undergraduate Computer Science department. All of these are in the Education, Certification & Awards section.`,
 
     contact: () =>
         'You can reach Kavin here:\n' +

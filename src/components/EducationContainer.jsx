@@ -9,6 +9,7 @@ const items = [
     kind: 'Award',
     title: 'Adapt and Impact Award',
     org: 'Belsterns Technologies',
+    duration: 'Annual Meetup 2026',
     icon: <Trophy />,
     featured: true,
   },
@@ -77,12 +78,16 @@ function EducationContainer() {
                 </div>
                 {(item.duration || item.score) && (
                   <div className="timeline-details">
-                    <div className="detail-row">
-                      <Calendar size={16} /> <span>{item.duration}</span>
-                    </div>
-                    <div className="detail-row">
-                      <Award size={16} /> <span>{item.score}</span>
-                    </div>
+                    {item.duration && (
+                      <div className="detail-row">
+                        <Calendar size={16} /> <span>{item.duration}</span>
+                      </div>
+                    )}
+                    {item.score && (
+                      <div className="detail-row">
+                        <Award size={16} /> <span>{item.score}</span>
+                      </div>
+                    )}
                   </div>
                 )}
                 {item.link && (
