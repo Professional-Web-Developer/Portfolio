@@ -234,7 +234,7 @@ const answers = {
 
 // Two sentences per stop, in page order (see tourStops in profile.js).
 const TOUR_TEXT = {
-    about: `${profile.name} is a software engineer at ${profile.company} with about 2 years of experience building complete web applications and AI agents, which are software helpers that carry out multi-step tasks on their own. This top section also has buttons to view the projects and download the résumé, Kavin's Claude certification badge and four quick facts.`,
+    about: `${profile.name} is a software engineer at ${profile.company} with about 2 years of experience building complete web applications and AI agents, which are software helpers that carry out multi-step tasks on their own. This top section also has buttons to view the projects and download the résumé, badges for Kavin's Adapt and Impact Award and Claude certification, and four quick facts.`,
     experience: `Kavin joined ${intern.company} in ${intern.location} as an intern in Sep 2024 and was promoted to full-time ${junior.role} within 4 months. Today Kavin builds web applications for clients and AI agents that automate reporting and other repetitive business work.`,
     projects: `The two featured projects are ${projects[0].title}, an AI shop assistant that takes orders and PayPal payments inside a chat, and ${projects[1].title}, a platform for AI assistants that can use tools and search your own documents. Below them are three earlier web apps (${projects
         .filter((p) => !p.featured)

@@ -1,7 +1,7 @@
 'use client';
 import React, { useCallback, useEffect, useRef, useState } from 'react';
 import dynamic from 'next/dynamic';
-import { ArrowUpRight, BadgeCheck, Car, Download } from 'lucide-react';
+import { ArrowUpRight, BadgeCheck, Car, Download, Trophy } from 'lucide-react';
 import './TopContainer.css';
 
 // Decorative WebGL graph: its own chunk, never part of first-load JS.
@@ -26,7 +26,7 @@ const agentSteps = [
 
 const facts = [
   { value: '~2 yrs', label: 'Building production apps' },
-  { value: 'Claude', label: 'Certified Architect' },
+  { value: 'Adapt & Impact', label: 'Award, Annual Meetup 2026' },
   { value: '8.4', label: 'MCA CGPA' },
   { value: '1st', label: 'Rank, B.Sc. Computer Science' },
 ];
@@ -93,11 +93,16 @@ function TopContainer() {
             <span className="gradient-text">AI agents</span> that ship.
           </h1>
 
-          <p className="description">
+          {/* Two versions: the short one replaces the full one on phones. */}
+          <p className="description description--full">
             I design and build web products with Next.js, TypeScript and PostgreSQL, and agentic
             workflows with Claude (tool calling, RAG with pgvector, Langfuse observability) that
             automate real business processes, from API and database design through to Dockerized
             deployment.
+          </p>
+          <p className="description description--short">
+            I build web products with Next.js, TypeScript and PostgreSQL, and AI agents with Claude
+            that automate real business processes.
           </p>
 
           <div className="cta-container">
@@ -107,20 +112,26 @@ function TopContainer() {
             <a href="/assets/KAVIN_PASUPATHY_RESUME.pdf" target="_blank" rel="noopener noreferrer" className="btn secondary-btn">
               <Download size={16} /> Resume
             </a>
-            <a href="/city" className="btn secondary-btn">
+            <a href="/city" className="btn secondary-btn btn-city">
               <Car size={16} aria-hidden="true" /> Drive through my resume
             </a>
           </div>
 
-          <a
-            className="cert-pill"
-            href="https://www.credly.com/badges/6cd276b2-03bc-44cf-98b6-950d17dbc8e3"
-            target="_blank"
-            rel="noopener noreferrer">
-            <BadgeCheck size={16} />
-            Claude Certified Architect – Foundations
-            <ArrowUpRight size={14} />
-          </a>
+          <div className="hero-badges">
+            <a className="cert-pill cert-pill--award" href="#education">
+              <Trophy size={16} aria-hidden="true" />
+              Adapt and Impact Award · 2026
+            </a>
+            <a
+              className="cert-pill"
+              href="https://www.credly.com/badges/6cd276b2-03bc-44cf-98b6-950d17dbc8e3"
+              target="_blank"
+              rel="noopener noreferrer">
+              <BadgeCheck size={16} />
+              Claude Certified Architect – Foundations
+              <ArrowUpRight size={14} />
+            </a>
+          </div>
         </div>
 
         <div className="hero-visuals">

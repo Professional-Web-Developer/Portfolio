@@ -1,7 +1,7 @@
 'use client';
 import React from 'react';
 import { motion } from 'framer-motion';
-import { Briefcase, Calendar } from 'lucide-react';
+import { Briefcase, Calendar, CheckCircle2 } from 'lucide-react';
 import './ExperienceContainer.css';
 
 const experience = [
@@ -10,6 +10,13 @@ const experience = [
         role: 'Junior Software Engineer',
         duration: 'Jan 2025 – Present',
         type: 'Full-time',
+        // Short, scannable wins shown above the detailed bullets.
+        highlights: [
+            'Promoted from intern in 4 months',
+            'Automated client reporting with AI agents',
+            'Leads client modules end-to-end',
+            'Adapt and Impact Award, 2026',
+        ],
         points: [
             'Develop and ship full-stack features for client web applications using Next.js, TypeScript and PostgreSQL, deployed in Dockerized environments.',
             'Build features for Eztest, an online test management platform built with Next.js and PostgreSQL, plus AI-agent based task orchestration and intelligent process automation for business workflows.',
@@ -80,6 +87,20 @@ function ExperienceContainer() {
                                             </div>
                                         </div>
                                     </div>
+
+                                    {item.highlights && (
+                                        <div className="exp-highlights">
+                                            <span className="exp-highlights__label">Key results</span>
+                                            <ul>
+                                                {item.highlights.map((h) => (
+                                                    <li key={h}>
+                                                        <CheckCircle2 size={15} aria-hidden="true" />
+                                                        {h}
+                                                    </li>
+                                                ))}
+                                            </ul>
+                                        </div>
+                                    )}
 
                                     <ul className="exp-points">
                                         {item.points.map((point, i) => (
