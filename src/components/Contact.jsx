@@ -49,20 +49,25 @@ function Contact() {
         </div>
 
         <div className="social-links">
-          <a href="https://github.com/Professional-Web-Developer" target="_blank" rel="noopener noreferrer" className="social-btn" title="GitHub" aria-label="GitHub profile (opens in a new tab)">
+          <a href="https://github.com/Professional-Web-Developer" target="_blank" rel="noopener noreferrer" className="social-btn" aria-label="GitHub profile (opens in a new tab)">
             <Github aria-hidden="true" />
+            <span>GitHub</span>
           </a>
-          <a href="https://www.linkedin.com/in/kavin-pasupathy-839010289/" target="_blank" rel="noopener noreferrer" className="social-btn" title="LinkedIn" aria-label="LinkedIn profile (opens in a new tab)">
+          <a href="https://www.linkedin.com/in/kavin-pasupathy-839010289/" target="_blank" rel="noopener noreferrer" className="social-btn" aria-label="LinkedIn profile (opens in a new tab)">
             <Linkedin aria-hidden="true" />
+            <span>LinkedIn</span>
           </a>
-          <a href="https://leetcode.com/u/KavinPasupathy/" target="_blank" rel="noopener noreferrer" className="social-btn" title="LeetCode" aria-label="LeetCode profile (opens in a new tab)">
+          <a href="https://leetcode.com/u/KavinPasupathy/" target="_blank" rel="noopener noreferrer" className="social-btn" aria-label="LeetCode profile (opens in a new tab)">
             <Code2 aria-hidden="true" />
+            <span>LeetCode</span>
           </a>
-          <a href="https://www.producthunt.com/@kavin_pasupathy" target="_blank" rel="noopener noreferrer" className="social-btn" title="Product Hunt" aria-label="Product Hunt profile (opens in a new tab)">
+          <a href="https://www.producthunt.com/@kavin_pasupathy" target="_blank" rel="noopener noreferrer" className="social-btn" aria-label="Product Hunt profile (opens in a new tab)">
             <Rocket aria-hidden="true" />
+            <span>Product Hunt</span>
           </a>
-          <a href="https://www.instagram.com/kavinpasupathy/" target="_blank" rel="noopener noreferrer" className="social-btn" title="Instagram" aria-label="Instagram profile (opens in a new tab)">
+          <a href="https://www.instagram.com/kavinpasupathy/" target="_blank" rel="noopener noreferrer" className="social-btn" aria-label="Instagram profile (opens in a new tab)">
             <Instagram aria-hidden="true" />
+            <span>Instagram</span>
           </a>
         </div>
       </motion.div>

@@ -38,7 +38,7 @@ export const STOPS = [
         type: 'facts',
         items: [
           { value: '~2 yrs', label: 'Building production apps' },
-          { value: 'Claude', label: 'Certified Architect' },
+          { value: 'Adapt & Impact', label: 'Award, Annual Meetup 2026' },
           { value: '8.4', label: 'MCA CGPA' },
           { value: '1st', label: 'Rank, B.Sc. Computer Science' },
         ],

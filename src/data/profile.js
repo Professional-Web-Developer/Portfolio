@@ -33,7 +33,7 @@ export const profile = {
         'Kavin Pasupathy is a software engineer at Belsterns Technologies in Chennai, India, with about 2 years of experience. Kavin builds complete web applications (both the screens you see and the behind-the-scenes part) and "AI agents": software helpers that use an AI model to carry out multi-step business tasks, such as preparing client reports, without someone doing each step by hand.',
     quickFacts: [
         '~2 yrs building production apps',
-        'Claude Certified Architect',
+        'Adapt and Impact Award, Annual Meetup 2026',
         '8.4 MCA CGPA',
         '1st rank, B.Sc. Computer Science',
     ],
@@ -249,7 +249,7 @@ export const destinations = {
     about: {
         kind: 'section',
         label: 'About',
-        summary: 'The introduction at the top of the page: who Kavin is, buttons to view projects and download the résumé, the Claude certification badge, an example of an AI agent run, and four quick facts.',
+        summary: 'The introduction at the top of the page: who Kavin is, buttons to view projects and download the résumé, badges for the Adapt and Impact Award and the Claude certification, an example of an AI agent run, and four quick facts.',
     },
     experience: {
         kind: 'section',

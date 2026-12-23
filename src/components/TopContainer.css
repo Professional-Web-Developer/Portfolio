@@ -86,6 +86,16 @@
     border-color: var(--primary);
 }
 
+.hero-badges {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.description--short {
+    display: none;
+}
+
 .cert-pill {
     display: inline-flex;
     align-items: center;
@@ -103,6 +113,10 @@
 
 .cert-pill svg:first-child {
     color: var(--success);
+}
+
+.cert-pill--award svg:first-child {
+    color: var(--warning);
 }
 
 .cert-pill:hover {
@@ -266,6 +280,89 @@
     }
 }
 
+/* Phones: a shorter intro so the work shows up sooner. */
+@media (max-width: 600px) {
+    .topcontainer {
+        padding: 104px 20px 48px;
+    }
+
+    .hero-eyebrow {
+        margin-bottom: 14px;
+    }
+
+    .hero-title {
+        margin-bottom: 16px;
+    }
+
+    .description--full {
+        display: none;
+    }
+
+    .description--short {
+        display: block;
+        font-size: 1.05rem;
+        margin-bottom: 24px;
+    }
+
+    /* View projects and Resume side by side; the city link sits under them. */
+    .cta-container {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+        margin-bottom: 18px;
+    }
+
+    .cta-container .btn {
+        padding: 12px 14px;
+    }
+
+    .cta-container .btn-city {
+        grid-column: 1 / -1;
+        padding: 6px 14px;
+        border-color: transparent;
+        font-size: 0.9rem;
+    }
+
+    .cert-pill {
+        font-size: 0.8rem;
+        padding: 7px 14px;
+    }
+
+    .hero-content {
+        gap: 32px;
+    }
+
+    .agent-card__bar {
+        padding: 10px 14px;
+    }
+
+    .agent-card__body {
+        padding: 12px;
+        gap: 6px;
+        font-size: 0.84rem;
+    }
+
+    .agent-task {
+        padding: 9px 12px;
+    }
+
+    .agent-step {
+        grid-template-columns: 50px 1fr;
+        gap: 10px;
+        padding: 6px 10px;
+    }
+
+    .hero-facts {
+        margin-top: 40px;
+        padding-top: 22px;
+        gap: 18px;
+    }
+
+    .hero-fact dt {
+        font-size: 1.4rem;
+    }
+}
+
 /* Entrance: runs from CSS so the server-rendered text is painted straight
    away. The headline, copy and CTAs only slide (never hidden); secondary
    pieces may fade. */
@@ -291,13 +388,13 @@
     animation: hero-slide 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-.cert-pill,
+.hero-badges,
 .hero-visuals,
 .hero-facts {
     animation: hero-fade 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
 }
 
-.cert-pill { animation-delay: 0.15s; }
+.hero-badges { animation-delay: 0.15s; }
 .hero-visuals { animation-delay: 0.1s; }
 .hero-facts { animation-delay: 0.25s; }
 
@@ -312,7 +409,7 @@
     .hero-title,
     .description,
     .cta-container,
-    .cert-pill,
+    .hero-badges,
     .hero-visuals,
     .hero-facts,
     .agent-step,
